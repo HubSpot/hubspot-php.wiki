@@ -1,5 +1,8 @@
 # Release Notes
 
+## v0.1.1
+
+- Blog (COS) API
 
 ## v0.1.0
 
