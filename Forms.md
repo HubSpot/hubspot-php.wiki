@@ -14,5 +14,5 @@
 #### Multiple checkboxes
 
 ```php
-["property_name" => "internal_value1;internalvalue2"];
+["property_name" => "internal_value1;internal_value2"];
 ```
