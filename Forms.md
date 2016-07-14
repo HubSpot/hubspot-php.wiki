@@ -5,13 +5,8 @@
 #### Checkbox
 
 ```php
-["property_name" => "true"]
-```
-
-or
-
-```php
-["property_name" => "false"]
+["property_name" => "true"];  // checked
+["property_name" => "false"]; // un-checked
 ```
 
 #### Multiple checkboxes
