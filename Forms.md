@@ -1,6 +1,8 @@
 ## Submitting a form
 
-### Property type syntaxes
+### Property type syntax gotchas
+
+**these are Hubspot's silliness, so don't blame me**
 
 #### Checkbox
 
