@@ -2,7 +2,7 @@
 
 ### Property type syntax gotchas
 
-**these are Hubspot's silliness, so don't blame me**
+*these are Hubspot's silliness, so don't blame me*
 
 #### Checkbox
 
